@@ -141,7 +141,7 @@ ToggleCycleRestartRuntime() {
 UpdateMonitorTimeDisplay() {
   global CURRENT_STAGE_COUNT, LogNextMonitor
   if (LogNextMonitor != "")
-    LogNextMonitor.Text := "監視: 10分毎の定期ポーリング実行中"
+    LogNextMonitor.Text := "監視: 定期ポーリング実行中"
 }
 
 UpdateLogCurrentStageText(writeFile := false) {
